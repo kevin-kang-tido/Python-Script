@@ -1,0 +1,89 @@
+[
+    {
+        "label": "threading",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "threading",
+        "description": "threading",
+        "detail": "threading",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "HttpUser",
+        "importPath": "locust",
+        "description": "locust",
+        "isExtraImport": true,
+        "detail": "locust",
+        "documentation": {}
+    },
+    {
+        "label": "task",
+        "importPath": "locust",
+        "description": "locust",
+        "isExtraImport": true,
+        "detail": "locust",
+        "documentation": {}
+    },
+    {
+        "label": "between",
+        "importPath": "locust",
+        "description": "locust",
+        "isExtraImport": true,
+        "detail": "locust",
+        "documentation": {}
+    },
+    {
+        "label": "http_flood",
+        "kind": 2,
+        "importPath": "food",
+        "description": "food",
+        "peekOfCode": "def http_flood():\n    \"\"\"\n    Function to send a flood of HTTP GET requests to the target URL.\n    It runs in an infinite loop until the main program is stopped.\n    \"\"\"\n    while True:\n        try:\n            # Send a GET request to the target URL\n            response = requests.get(target_url, timeout=5) # 5 second timeout\n            # You can print the status code to see the server's response",
+        "detail": "food",
+        "documentation": {}
+    },
+    {
+        "label": "target_url",
+        "kind": 5,
+        "importPath": "food",
+        "description": "food",
+        "peekOfCode": "target_url = 'http://34.232.108.31:3000' \n# Number of concurrent threads (simulated \"users\")\nthread_count = 200\n# The name of the function to execute the attack\ndef http_flood():\n    \"\"\"\n    Function to send a flood of HTTP GET requests to the target URL.\n    It runs in an infinite loop until the main program is stopped.\n    \"\"\"\n    while True:",
+        "detail": "food",
+        "documentation": {}
+    },
+    {
+        "label": "thread_count",
+        "kind": 5,
+        "importPath": "food",
+        "description": "food",
+        "peekOfCode": "thread_count = 200\n# The name of the function to execute the attack\ndef http_flood():\n    \"\"\"\n    Function to send a flood of HTTP GET requests to the target URL.\n    It runs in an infinite loop until the main program is stopped.\n    \"\"\"\n    while True:\n        try:\n            # Send a GET request to the target URL",
+        "detail": "food",
+        "documentation": {}
+    },
+    {
+        "label": "WebsiteUser",
+        "kind": 6,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "class WebsiteUser(HttpUser):\n    wait_time = between(1, 5)\n    @task\n    def visit_homepage(self):\n        \"\"\"Simulates a user visiting the homepage.\"\"\"\n        self.client.get(\"/\")\n        print(\"User visited the homepage.\")\n    @task(3)\n    def visit_about_page(self):\n        \"\"\"Simulates a user visiting the another page.\"\"\"",
+        "detail": "main",
+        "documentation": {}
+    }
+]
